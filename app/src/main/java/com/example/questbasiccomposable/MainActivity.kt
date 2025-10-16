@@ -15,3 +15,13 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
+            QuestBasicComposableTheme{
+                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
+                    TataletakColumnRow(
+                        modifier = Modifier.padding(paddingValues = innerPadding)
+                    )
+                }
+            }
+        }
+    }
+}
